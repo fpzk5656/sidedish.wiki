@@ -225,10 +225,46 @@
 }
 ```
 
-#### `POST {퍼블릭 IP 주소}:8080/api/v1/orders`
+#### `POST {퍼블릭 IP 주소}:8080/api/v1/products/orders`
 
 ```
 /api/v1/products/orders
+
+// request (요청 JSON)
+{
+    "id": 1,
+    "quantity": 20
+}
+
+
+// 위의 요청한 결과를 보려면 세부 정보 불러오기를 하면 된다.
+/api/v1/products/1/detail
+
+{
+    "timestamp": "2022-04-27T16:21:03.1741133",
+    "statusCode": 200,
+    "statusName": "OK",
+    "message": "성공",
+    "data": {
+        "id": 1,
+        "name": "오리 주물럭_반조리",
+        "content": "감칠맛 나는 매콤한 양념",
+        "price": 15800,
+        "discountPrice": 12640,
+        "quantity": 80,                  // 원래 100 이었던 quantity 가 80 으로 바뀐 것을 볼 수 있다. 
+        "dishType": "메인",
+        "sideDishType": null,
+        "applyEvent": "런칭특가",
+        "imgUrl": [
+            "http://public.codesquad.kr/jk/storeapp/data/main/1155_ZIP_P_0081_T.jpg"
+        ],
+        "deliveryType": 2,
+        "shippingInfo": {
+            "deliveryCharge": 2200,
+            "deliveryInfo": "서울 경기 새벽 배송"
+        }
+    }
+}
 
 
 ```
