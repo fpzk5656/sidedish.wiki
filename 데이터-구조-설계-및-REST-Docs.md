@@ -47,7 +47,7 @@
 |상세 정보|content|varchar(300)|
 |가격|price|Integer|
 |요리타입|dish_type|varchar(30)|
-|반찬타입|side_dish_type|varchar(30)|
+|반찬타입|sidedish_type|varchar(30)|
 |적용중인 이벤트|apply_event|varchar(30)|
 |이미지 경로|img_url|varchar(300)|
 |배송 타입|delivery_type|Integer|
